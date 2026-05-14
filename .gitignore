@@ -1,0 +1,27 @@
+# Maven
+**/target/
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+mobile-app/node_modules/
+mobile-app/.expo/
+mobile-app/dist/
+mobile-app/web-build/
+
+# Docker volumes
+pgdata-produits/
+pgdata-avis/
+
+# Logs
+*.log

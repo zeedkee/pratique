@@ -1,0 +1,13 @@
+package com.boutique.produits;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cache.annotation.EnableCaching;
+
+@SpringBootApplication
+@EnableCaching
+public class ProduitsServiceApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(ProduitsServiceApplication.class, args);
+    }
+}
